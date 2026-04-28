@@ -18,7 +18,7 @@ Detect fraudulent credit card transactions from 284,807 transactions where only 
 
 ## Live Demo
 
-[![nbviewer](https://img.shields.io/badge/View-Notebook-blue)](https://nbviewer.org/github/YOUR_USERNAME/xgboost-credit-fraud/blob/main/notebook.ipynb)
+[![nbviewer](https://img.shields.io/badge/View-Notebook-blue)](https://nbviewer.org/github/shrivastavashashwat111/xgboost-credit-fraud/blob/main/notebook.ipynb)
 
 ---
 
@@ -77,7 +77,7 @@ A model that always predicts "Legitimate" achieves **99.83% accuracy** but catch
 ## How to Run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/xgboost-credit-fraud.git
+git clone https://github.com/shrivastavashashwat111/xgboost-credit-fraud.git
 cd xgboost-credit-fraud
 
 python -m venv venv
